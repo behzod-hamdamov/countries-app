@@ -1,0 +1,44 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  transition: all .3s;
+}
+
+.container {
+  max-width: 1328px;
+  width: 100%;
+  padding: 0 24px;
+  margin: 0 auto;
+}
+
+button, input {
+  background: none;
+  border: none;
+  outline: none;
+  font-family: inherit;
+  color: inherit;
+  cursor: pointer;
+}
+
+img, button {
+  user-select: none;
+}
+
+ul {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+  font-family: inherit;
+  color: inherit;
+  user-select: none;
+}
+
+body {
+  min-height: 100vh;
+  font-family: "Nunito sans", sans-serif;
+  color: white;
+  background-color: rgba(32, 44, 54, 1);
+}
