@@ -1,0 +1,104 @@
+main.description-page {
+  display: flex;
+
+  .container {
+    flex-direction: column;
+    gap: 133px;
+    align-items: end;
+
+    svg {
+      width: 24px;
+      height: 24px;
+    }
+
+    .country {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 40px;
+
+      img {
+        max-width: 560px;
+        width: 100%;
+        min-height: 401px;
+        border-radius: 10px;
+        box-shadow: 0px 0px 14px 4px rgba(0, 0, 0, 0.03);
+        object-fit: cover;
+        object-position: 20%;
+      }
+
+      .description {
+        max-width: 531px;
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        gap: 68px;
+
+        .about-country {
+          min-height: 227px;
+          display: flex;
+          flex-direction: column;
+          gap: 23px;
+
+          h3 {
+            font-weight: 800;
+            font-size: 32px;
+            line-height: 44px;
+          }
+
+          .more {
+            width: 100%;
+            display: flex;
+            gap: 75px;
+
+            ul {
+              display: flex;
+              flex-direction: column;
+              gap: 4px;
+
+              li {
+                span {
+                  font-weight: 600;
+                  font-size: 16px;
+                  line-height: 32px;
+
+                  &:nth-last-child(1) {
+                    font-weight: 300;
+                  }
+                }
+              }
+            }
+          }
+        }
+
+        .borders {
+          width: 100%;
+          display: flex;
+          gap: 15px;
+
+          span {
+            font-weight: 600;
+            font-size: 16px;
+            line-height: 24px;
+            flex-shrink: 0;
+          }
+
+          ul {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+            justify-content: center;
+
+            li {
+              padding: 5px 28px;
+              background-color: rgba(43, 56, 68, 1);
+              border-radius: 2px;
+              box-shadow: 0px 0px 4px 1px rgba(0, 0, 0, 0.1);
+            }
+          }
+        }
+      }
+    }
+  }
+}
