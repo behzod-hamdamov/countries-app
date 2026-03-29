@@ -52,7 +52,7 @@ export function FilterDropdown({ countries, setFilteredArr }) {
       >
         <li className="select" data-title="" >All</li>
         <li className="select" data-title="Africa" >Africa</li>
-        <li className="select" data-title="America" >America</li>
+        <li className="select" data-title="Americas" >Americas</li>
         <li className="select" data-title="Asia" >Asia</li>
         <li className="select" data-title="Europe" >Europe</li>
         <li className="select" data-title="Oceania" >Oceania</li>

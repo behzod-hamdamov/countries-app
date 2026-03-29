@@ -17,3 +17,8 @@ export function filterByRegion(arr = [], title) {
   if(title === "") return arr
   return arr.filter(country => country.region == title)
 }
+
+export function filterByName(arr = [], title) {
+  if (title === "") return arr
+  return arr.filter(country => country.name.common.toLowerCase().includes(title))
+}

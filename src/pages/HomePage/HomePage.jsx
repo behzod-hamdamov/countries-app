@@ -1,9 +1,10 @@
 import "./HomePage.scss";
 
-import { CountriesList, FilterDropdown } from "../../components";
+import { CountriesList, FilterDropdown, SearchInput } from "../../components";
 import { useState, useEffect } from "react";
 
 export function HomePage() {
+  const [searchedArr, setSearchedArr] = useState(null)
   const [filteredArr, setFilteredArr] = useState(null)
   const [countries, setCountries] = useState(null);
 
@@ -18,13 +19,22 @@ export function HomePage() {
       });
   }, []);
 
+  useEffect(() => {
+    setFilteredArr(null)
+  }, [countries])
+
+  useEffect(() => {
+    setSearchedArr(null)
+  }, [filteredArr || countries])
+
   return (
     <main>
       <div className="container">
         <div className="filters">
+          <SearchInput countries={filteredArr || countries} setSearchedArr={setSearchedArr} />
           <FilterDropdown countries={countries} setFilteredArr={setFilteredArr} />
         </div>
-        <CountriesList countries={filteredArr || countries} />
+        <CountriesList countries={searchedArr || filteredArr || countries} />
       </div>
     </main>
   );
