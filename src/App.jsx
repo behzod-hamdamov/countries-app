@@ -1,9 +1,15 @@
-
+import { Routes, Route } from "react-router"
+import { MainLayout } from "./layouts"
 
 function App() {
 
   return (
     <>
+      <Routes>
+        <Route element={<MainLayout />} >
+          <Route path="/"/>
+        </Route>
+      </Routes>
     </>
   )
 }
