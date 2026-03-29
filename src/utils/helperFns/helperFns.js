@@ -12,3 +12,8 @@ export function splitNum(n) {
   }
   return result.split('').reverse().join('')
 }
+
+export function filterByRegion(arr = [], title) {
+  if(title === "") return arr
+  return arr.filter(country => country.region == title)
+}
