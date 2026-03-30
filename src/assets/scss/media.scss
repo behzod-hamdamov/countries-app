@@ -1,0 +1,147 @@
+@media (max-width: 1120px) {
+  body {
+    main {
+
+      &.description-page {
+        padding-bottom: 65px;
+
+        .container {
+          gap: 45px;
+
+          .country {
+            flex-direction: column;
+            align-items: start;
+
+            img {
+              max-width: 700px;
+            }
+
+            .description {
+              max-width: 100%;
+              flex-direction: row;
+
+              .about-country {
+                flex-shrink: 0;
+              }
+
+              .borders {
+                flex-direction: column;
+                align-items: start;
+              }
+            }
+          }
+        }
+      }
+
+      ul.countries-list {
+        grid-template-columns: repeat(3, 1fr);
+        place-items: center;
+        column-gap: 40px;
+
+        li.country {
+          max-width: 100%;
+          width: 100%;
+        }
+      }
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  body {
+    header {
+      .container {
+        a.logo {
+          font-size: 14px;
+          line-height: 20px;
+        }
+
+        button {
+          font-size: 12px;
+          line-height: 16px;
+
+          svg {
+            height: 16px;
+          }
+        }
+      }
+    }
+
+    main {
+      padding-top: 24px;
+
+      &.description-page {
+
+        .container {
+
+          .country {
+            
+            .description {
+              flex-direction: column;
+              gap: 34px;
+            }
+          }
+        }
+      }
+
+      .container {
+        .filters {
+          flex-direction: column;
+          gap: 40px;
+          align-items: start;
+        }
+      }
+
+      ul.countries-list {
+        padding-bottom: 65px;
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+  }
+}
+
+
+@media (max-width: 500px) {
+
+  .container {
+    padding: 0 16px;
+  }
+
+  body {
+    main {
+
+      &.description-page {
+
+        .container {
+
+          .country {
+
+            img {
+              min-height: 229px;
+            }
+
+            .description {
+
+              .about-country {
+                gap: 16px;
+
+                .more {
+                  flex-direction: column;
+                  gap: 32px;
+                }
+              }
+            }
+          }
+        }
+      }
+
+      ul.countries-list {
+        grid-template-columns: repeat(1, 1fr);
+
+        li.country {
+          max-width: 320px;
+        }
+      }
+    }
+  }
+}
