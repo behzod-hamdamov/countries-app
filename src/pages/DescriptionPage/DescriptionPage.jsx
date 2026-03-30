@@ -17,7 +17,7 @@ export function DescriptionPage() {
       .then((data) => {
         setCountryData(createCountryObj(data));
       });
-  }, []);
+  }, [cca3]);
 
   return (
     <main className="description-page">
@@ -78,7 +78,7 @@ export function DescriptionPage() {
             <div className="borders">
               <span>Border Countries: </span>
               <ul>
-                {countryData?.borders.map((border, i) => <li key={i}>{border}</li>)}
+                {countryData?.borders.map((border, i) => <li key={i}><Link to={"/description/" + border}>{border}</Link></li>)}
               </ul>
             </div>
           </div>
